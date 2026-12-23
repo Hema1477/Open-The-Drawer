@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Open The Drawer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+<nav>
+<h2>Open The Drawer</h2>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#challenge">Challenge</a></li>
+<li><a href="#impact">Impact</a></li>
+<li><a href="#pledge">Pledge</a></li>
+</ul>
+</nav>
+<div class="hero-content">
+<h1>Every Forgotten Device Deserves a Second Life</h1>
+<p>Open one drawer. Find one device. Recycle responsibly.</p>
+<button onclick="scrollToSection('challenge')">Join Challenge</button>
+</div>
+</header>
+
+<section id="about">
+<h2>About E-Waste</h2>
+<p>Millions of electronic devices remain forgotten in homes. Recycling them helps recover valuable materials and protects the environment.</p>
+</section>
+
+<section id="challenge">
+<h2>Open Your Drawer Challenge</h2>
+<label>Phones</label><input id="phones" type="number" value="0">
+<label>Chargers</label><input id="chargers" type="number" value="0">
+<label>Earphones</label><input id="earphones" type="number" value="0">
+<label>Batteries</label><input id="batteries" type="number" value="0">
+<button onclick="calculate()">Calculate</button>
+<h3 id="result"></h3>
+</section>
+
+<section id="impact">
+<h2>Campaign Impact</h2>
+<div class="cards">
+<div><h3 id="people">0</h3><p>Participants</p></div>
+<div><h3 id="devices">0</h3><p>Devices</p></div>
+<div><h3 id="co2">0</h3><p>CO₂ Saved</p></div>
+</div>
+</section>
+
+<section id="pledge">
+<h2>Take the Green Pledge</h2>
+<input id="name" placeholder="Your Name">
+<button onclick="pledge()">Submit</button>
+<p id="msg"></p>
+</section>
+
+<footer>
+<p>© 2026 Open The Drawer Campaign</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
